@@ -4,847 +4,847 @@
   "symbol": "btc",
   "name": "Bitcoin",
   "tv": "BINANCE:BTCUSDT",
-  "mc": 994618533394,
+  "mc": 993959573161,
   "rank": 1,
-  "cg_price": 49424,
-  "cg_24h": 0.0469,
-  "cg_7d": 5.6115
+  "cg_price": 49391,
+  "cg_24h": -0.80883,
+  "cg_7d": 4.5583
  },
  {
   "id": "ethereum",
   "symbol": "eth",
   "name": "Ethereum",
   "tv": "BINANCE:ETHUSDT",
-  "mc": 193230302702,
+  "mc": 193371986928,
   "rank": 2,
-  "cg_price": 1579.48,
-  "cg_24h": 0.25902,
-  "cg_7d": 2.3492
+  "cg_price": 1580.64,
+  "cg_24h": -0.22039,
+  "cg_7d": 1.0495
  },
  {
   "id": "binancecoin",
   "symbol": "bnb",
   "name": "BNB",
   "tv": "BINANCE:BNBUSDT",
-  "mc": 61397709426,
+  "mc": 61466381791,
   "rank": 5,
-  "cg_price": 466.87,
-  "cg_24h": 0.51717,
-  "cg_7d": 3.4392
+  "cg_price": 467.4,
+  "cg_24h": 0.21702,
+  "cg_7d": 2.7358
  },
  {
   "id": "ripple",
   "symbol": "xrp",
   "name": "XRP",
   "tv": "BINANCE:XRPUSDT",
-  "mc": 51432730919,
+  "mc": 51223283860,
   "rank": 6,
-  "cg_price": 0.806831,
-  "cg_24h": -0.8917,
-  "cg_7d": 2.2381
+  "cg_price": 0.803545,
+  "cg_24h": -1.48144,
+  "cg_7d": 1.3082
  },
  {
   "id": "solana",
   "symbol": "sol",
   "name": "Solana",
   "tv": "BINANCE:SOLUSDT",
-  "mc": 35959996384,
+  "mc": 35791077344,
   "rank": 7,
-  "cg_price": 60.27,
-  "cg_24h": -1.07816,
-  "cg_7d": 0.9709
+  "cg_price": 59.99,
+  "cg_24h": -1.95023,
+  "cg_7d": -0.4418
  },
  {
   "id": "tron",
   "symbol": "trx",
   "name": "TRON",
   "tv": "BINANCE:TRXUSDT",
-  "mc": 27214127030,
+  "mc": 27213629757,
   "rank": 9,
-  "cg_price": 0.286147,
-  "cg_24h": -0.11794,
-  "cg_7d": 0.9643
+  "cg_price": 0.286142,
+  "cg_24h": 0.01939,
+  "cg_7d": 0.9082
  },
  {
   "id": "hyperliquid",
   "symbol": "hype",
   "name": "Hyperliquid",
   "tv": "GATEIO:HYPEUSDT",
-  "mc": 16393746016,
+  "mc": 16323486332,
   "rank": 10,
-  "cg_price": 69.75,
-  "cg_24h": 0.27568,
-  "cg_7d": 6.1175
+  "cg_price": 69.45,
+  "cg_24h": -0.44531,
+  "cg_7d": 4.7268
  },
  {
   "id": "zcash",
   "symbol": "zec",
   "name": "Zcash",
   "tv": "BINANCE:ZECUSDT",
-  "mc": 13798648395,
+  "mc": 13785928316,
   "rank": 11,
-  "cg_price": 806.9,
-  "cg_24h": 0.38758,
-  "cg_7d": 20.0805
+  "cg_price": 806.16,
+  "cg_24h": -0.45522,
+  "cg_7d": 18.3298
  },
  {
   "id": "dogecoin",
   "symbol": "doge",
   "name": "Dogecoin",
   "tv": "BINANCE:DOGEUSDT",
-  "mc": 7733907634,
+  "mc": 7676257032,
   "rank": 14,
-  "cg_price": 0.04919645,
-  "cg_24h": -1.17905,
-  "cg_7d": -0.88
+  "cg_price": 0.04882973,
+  "cg_24h": -2.45362,
+  "cg_7d": -2.5527
  },
  {
   "id": "monero",
   "symbol": "xmr",
   "name": "Monero",
   "tv": "KUCOIN:XMRUSDT",
-  "mc": 7424583079,
+  "mc": 7367142611,
   "rank": 15,
-  "cg_price": 393.89,
-  "cg_24h": -1.71893,
-  "cg_7d": 5.2015
+  "cg_price": 390.85,
+  "cg_24h": -5.38445,
+  "cg_7d": 2.3201
  },
  {
   "id": "chainlink",
   "symbol": "link",
   "name": "Chainlink",
   "tv": "BINANCE:LINKUSDT",
-  "mc": 6100015952,
+  "mc": 6082384379,
   "rank": 16,
-  "cg_price": 7.84,
-  "cg_24h": -0.04977,
-  "cg_7d": -0.6193
+  "cg_price": 7.82,
+  "cg_24h": -1.46745,
+  "cg_7d": -1.0548
  },
  {
   "id": "whitebit",
   "symbol": "wbt",
   "name": "WhiteBIT Coin",
   "tv": "BINANCE:WBTUSDT",
-  "mc": 5978503485,
+  "mc": 5976554743,
   "rank": 17,
-  "cg_price": 50.46,
-  "cg_24h": 0.03999,
-  "cg_7d": 3.3664
+  "cg_price": 50.45,
+  "cg_24h": -0.66986,
+  "cg_7d": 2.0191
  },
  {
   "id": "cardano",
   "symbol": "ada",
   "name": "Cardano",
   "tv": "BINANCE:ADAUSDT",
-  "mc": 4806334801,
+  "mc": 4769103065,
   "rank": 19,
-  "cg_price": 0.127755,
-  "cg_24h": -0.99577,
-  "cg_7d": -4.0065
+  "cg_price": 0.126766,
+  "cg_24h": -2.64878,
+  "cg_7d": -5.2621
  },
  {
   "id": "stellar",
   "symbol": "xlm",
   "name": "Stellar",
   "tv": "BINANCE:XLMUSDT",
-  "mc": 4138431746,
+  "mc": 4126859939,
   "rank": 21,
-  "cg_price": 0.115664,
-  "cg_24h": -1.80693,
-  "cg_7d": -2.477
+  "cg_price": 0.115341,
+  "cg_24h": -2.6012,
+  "cg_7d": -4.2902
  },
  {
   "id": "bitcoin-cash",
   "symbol": "bch",
   "name": "Bitcoin Cash",
   "tv": "BINANCE:BCHUSDT",
-  "mc": 3741004441,
+  "mc": 3727946038,
   "rank": 22,
-  "cg_price": 185.79,
-  "cg_24h": -0.24217,
-  "cg_7d": 2.4077
+  "cg_price": 185.14,
+  "cg_24h": -1.05951,
+  "cg_7d": 1.0363
  },
  {
   "id": "canton-network",
   "symbol": "cc",
   "name": "Canton",
   "tv": "GATEIO:CCUSDT",
-  "mc": 3639460799,
+  "mc": 3663775149,
   "rank": 23,
-  "cg_price": 0.090338,
-  "cg_24h": 4.77796,
-  "cg_7d": 15.3153
+  "cg_price": 0.09094,
+  "cg_24h": 2.32863,
+  "cg_7d": 14.3537
  },
  {
   "id": "litecoin",
   "symbol": "ltc",
   "name": "Litecoin",
   "tv": "BINANCE:LTCUSDT",
-  "mc": 3294823005,
+  "mc": 3287754681,
   "rank": 24,
-  "cg_price": 42.25,
-  "cg_24h": 1.74936,
-  "cg_7d": -2.6795
+  "cg_price": 42.16,
+  "cg_24h": -0.33069,
+  "cg_7d": -4.3932
  },
  {
   "id": "near",
   "symbol": "near",
   "name": "NEAR Protocol",
   "tv": "BINANCE:NEARUSDT",
-  "mc": 2940397124,
+  "mc": 2958850362,
   "rank": 26,
-  "cg_price": 2.24,
-  "cg_24h": 0.51312,
-  "cg_7d": -5.595
+  "cg_price": 2.25,
+  "cg_24h": -0.11645,
+  "cg_7d": -7.539
  },
  {
   "id": "uniswap",
   "symbol": "uni",
   "name": "Uniswap",
   "tv": "BINANCE:UNIUSDT",
-  "mc": 2730548730,
+  "mc": 2745854874,
   "rank": 28,
-  "cg_price": 4.51,
-  "cg_24h": 2.034,
-  "cg_7d": 0.7117
+  "cg_price": 4.54,
+  "cg_24h": 1.68493,
+  "cg_7d": -0.4745
  },
  {
   "id": "avalanche-2",
   "symbol": "avax",
   "name": "Avalanche",
   "tv": "BINANCE:AVAXUSDT",
-  "mc": 2569531673,
+  "mc": 2570790232,
   "rank": 29,
   "cg_price": 5.75,
-  "cg_24h": -2.53776,
-  "cg_7d": -5.6751
+  "cg_24h": -2.57943,
+  "cg_7d": -6.4173
  },
  {
   "id": "sui",
   "symbol": "sui",
   "name": "Sui",
   "tv": "BINANCE:SUIUSDT",
-  "mc": 2379242783,
-  "rank": 35,
-  "cg_price": 0.571983,
-  "cg_24h": -1.44338,
-  "cg_7d": -4.5067
+  "mc": 2365058047,
+  "rank": 36,
+  "cg_price": 0.568573,
+  "cg_24h": -3.13627,
+  "cg_7d": -6.7363
  },
  {
   "id": "bittensor",
   "symbol": "tao",
   "name": "Bittensor",
   "tv": "BINANCE:TAOUSDT",
-  "mc": 2193148734,
+  "mc": 2172103760,
   "rank": 37,
-  "cg_price": 186.92,
-  "cg_24h": 10.41231,
-  "cg_7d": 5.6852
+  "cg_price": 185.13,
+  "cg_24h": 6.61624,
+  "cg_7d": 3.4171
  },
  {
   "id": "the-open-network",
   "symbol": "gram",
   "name": "Gram (prev. Toncoin)",
   "tv": "BINANCE:GRAMUSDT",
-  "mc": 2145453421,
+  "mc": 2122171340,
   "rank": 38,
-  "cg_price": 0.732089,
-  "cg_24h": -0.28847,
-  "cg_7d": -2.3449
+  "cg_price": 0.723768,
+  "cg_24h": -1.35283,
+  "cg_7d": -5.4874
  },
  {
   "id": "hedera-hashgraph",
   "symbol": "hbar",
   "name": "Hedera",
   "tv": "BINANCE:HBARUSDT",
-  "mc": 2067837585,
+  "mc": 2054924428,
   "rank": 39,
-  "cg_price": 0.04662726,
-  "cg_24h": -1.2456,
-  "cg_7d": -2.5219
+  "cg_price": 0.04633609,
+  "cg_24h": -1.91534,
+  "cg_7d": -4.4449
  },
  {
   "id": "usd1-wlfi",
   "symbol": "usd1",
   "name": "USD1",
   "tv": "BINANCE:USD1USDT",
-  "mc": 1974476818,
+  "mc": 1974518998,
   "rank": 40,
-  "cg_price": 0.998982,
-  "cg_24h": -0.0287,
-  "cg_7d": 0.0037
+  "cg_price": 0.999003,
+  "cg_24h": -0.03408,
+  "cg_7d": -0.0044
  },
  {
   "id": "shiba-inu",
   "symbol": "shib",
   "name": "Shiba Inu",
   "tv": "BINANCE:SHIBUSDT",
-  "mc": 1877117153,
+  "mc": 1865449249,
   "rank": 41,
-  "cg_price": 3.19e-06,
-  "cg_24h": 0.10641,
-  "cg_7d": -2.1737
- },
- {
-  "id": "okb",
-  "symbol": "okb",
-  "name": "OKB",
-  "tv": "GATEIO:OKBUSDT",
-  "mc": 1771043407,
-  "rank": 43,
-  "cg_price": 84.34,
-  "cg_24h": 2.95198,
-  "cg_7d": 2.6675
+  "cg_price": 3.17e-06,
+  "cg_24h": -1.04781,
+  "cg_7d": -3.7353
  },
  {
   "id": "ethena",
   "symbol": "ena",
   "name": "Ethena",
   "tv": "BINANCE:ENAUSDT",
-  "mc": 1746045963,
+  "mc": 1760442369,
+  "rank": 43,
+  "cg_price": 0.129504,
+  "cg_24h": -1.03289,
+  "cg_7d": -3.7872
+ },
+ {
+  "id": "okb",
+  "symbol": "okb",
+  "name": "OKB",
+  "tv": "GATEIO:OKBUSDT",
+  "mc": 1751673247,
   "rank": 44,
-  "cg_price": 0.128445,
-  "cg_24h": 0.97939,
-  "cg_7d": 0.6347
+  "cg_price": 83.41,
+  "cg_24h": 1.3116,
+  "cg_7d": 2.1893
  },
  {
   "id": "quant-network",
   "symbol": "qnt",
   "name": "Quant",
   "tv": "BINANCE:QNTUSDT",
-  "mc": 1722877608,
+  "mc": 1732279933,
   "rank": 46,
-  "cg_price": 118.36,
-  "cg_24h": -1.56982,
-  "cg_7d": -2.2495
+  "cg_price": 119.01,
+  "cg_24h": -1.86649,
+  "cg_7d": -4.4012
  },
  {
   "id": "pepe",
   "symbol": "pepe",
   "name": "Pepe",
   "tv": "BINANCE:PEPEUSDT",
-  "mc": 1632870779,
-  "rank": 48,
-  "cg_price": 3.88e-06,
-  "cg_24h": -0.31379,
-  "cg_7d": -6.3072
+  "mc": 1622530667,
+  "rank": 49,
+  "cg_price": 3.86e-06,
+  "cg_24h": -1.92752,
+  "cg_7d": -7.3516
  },
  {
   "id": "aave",
   "symbol": "aave",
   "name": "Aave",
   "tv": "BINANCE:AAVEUSDT",
-  "mc": 1459512038,
+  "mc": 1464541702,
   "rank": 53,
-  "cg_price": 94.48,
-  "cg_24h": 0.0326,
-  "cg_7d": -0.6347
- },
- {
-  "id": "morpho",
-  "symbol": "morpho",
-  "name": "Morpho",
-  "tv": "MEXC:MORPHOUSDT",
-  "mc": 1124766899,
-  "rank": 60,
-  "cg_price": 1.58,
-  "cg_24h": 0.8207,
-  "cg_7d": -7.9293
+  "cg_price": 94.81,
+  "cg_24h": -0.46022,
+  "cg_7d": -1.6669
  },
  {
   "id": "rain",
   "symbol": "rain",
   "name": "Rain",
   "tv": "GATEIO:RAINUSDT",
-  "mc": 1120111345,
+  "mc": 1310435151,
+  "rank": 55,
+  "cg_price": 0.00158574,
+  "cg_24h": -1.58848,
+  "cg_7d": -5.7595
+ },
+ {
+  "id": "morpho",
+  "symbol": "morpho",
+  "name": "Morpho",
+  "tv": "MEXC:MORPHOUSDT",
+  "mc": 1119135941,
   "rank": 61,
-  "cg_price": 0.00156787,
-  "cg_24h": -2.2106,
-  "cg_7d": -7.8954
+  "cg_price": 1.58,
+  "cg_24h": -0.72688,
+  "cg_7d": -7.7077
  },
  {
   "id": "pump-fun",
   "symbol": "pump",
   "name": "Pump.fun",
   "tv": "BINANCE:PUMPUSDT",
-  "mc": 1071021065,
+  "mc": 1083924548,
   "rank": 62,
-  "cg_price": 0.00308469,
-  "cg_24h": -0.97051,
-  "cg_7d": 7.0379
+  "cg_price": 0.00312212,
+  "cg_24h": -1.65307,
+  "cg_7d": 7.1001
  },
  {
   "id": "sky",
   "symbol": "sky",
   "name": "Sky",
   "tv": "MEXC:SKYUSDT",
-  "mc": 1018032203,
+  "mc": 1016827369,
   "rank": 63,
-  "cg_price": 0.04408533,
-  "cg_24h": 1.55345,
-  "cg_7d": -8.1651
+  "cg_price": 0.04403315,
+  "cg_24h": 1.11123,
+  "cg_7d": -6.454
  },
  {
   "id": "aster-2",
   "symbol": "aster",
   "name": "Aster",
   "tv": "BINANCE:ASTERUSDT",
-  "mc": 1010130492,
+  "mc": 1006954608,
   "rank": 64,
-  "cg_price": 0.399233,
-  "cg_24h": -0.30423,
-  "cg_7d": -0.6072
+  "cg_price": 0.397978,
+  "cg_24h": -1.66535,
+  "cg_7d": -1.6041
  },
  {
   "id": "worldcoin-wld",
   "symbol": "wld",
   "name": "Worldcoin",
   "tv": "MEXC:WLDUSDT",
-  "mc": 984194167,
+  "mc": 980468920,
   "rank": 65,
-  "cg_price": 0.25528,
-  "cg_24h": 0.48071,
-  "cg_7d": -2.3707
+  "cg_price": 0.254313,
+  "cg_24h": -2.78827,
+  "cg_7d": -2.2589
  },
  {
   "id": "algorand",
   "symbol": "algo",
   "name": "Algorand",
   "tv": "GATEIO:ALGOUSDT",
-  "mc": 972361908,
+  "mc": 964390878,
   "rank": 66,
-  "cg_price": 0.106992,
-  "cg_24h": -0.64547,
-  "cg_7d": 4.1572
+  "cg_price": 0.106114,
+  "cg_24h": -2.01852,
+  "cg_7d": 2.0107
  },
  {
   "id": "polkadot",
   "symbol": "dot",
   "name": "Polkadot",
   "tv": "BINANCE:DOTUSDT",
-  "mc": 930228428,
+  "mc": 925054982,
   "rank": 67,
-  "cg_price": 0.541287,
-  "cg_24h": -2.46239,
-  "cg_7d": -8.1293
+  "cg_price": 0.538269,
+  "cg_24h": -3.41928,
+  "cg_7d": -9.3795
  },
  {
   "id": "internet-computer",
   "symbol": "icp",
   "name": "Internet Computer",
   "tv": "GATEIO:ICPUSDT",
-  "mc": 805601079,
+  "mc": 793445792,
   "rank": 69,
-  "cg_price": 1.44,
-  "cg_24h": -0.91547,
-  "cg_7d": -5.5041
+  "cg_price": 1.42,
+  "cg_24h": -4.00441,
+  "cg_7d": -9.8295
  },
  {
   "id": "ethereum-classic",
   "symbol": "etc",
   "name": "Ethereum Classic",
   "tv": "BINANCE:ETCUSDT",
-  "mc": 787242497,
+  "mc": 778359948,
   "rank": 70,
-  "cg_price": 4.94,
-  "cg_24h": 0.05936,
-  "cg_7d": -0.5023
+  "cg_price": 4.88,
+  "cg_24h": -2.24605,
+  "cg_7d": -2.352
  },
  {
   "id": "arbitrum",
   "symbol": "arb",
   "name": "Arbitrum",
   "tv": "BINANCE:ARBUSDT",
-  "mc": 759480704,
+  "mc": 758175699,
   "rank": 72,
-  "cg_price": 0.105408,
-  "cg_24h": -0.93592,
-  "cg_7d": -2.193
+  "cg_price": 0.105227,
+  "cg_24h": -2.5488,
+  "cg_7d": -4.3661
  },
  {
   "id": "ondo-finance",
   "symbol": "ondo",
   "name": "Ondo",
   "tv": "BINANCE:ONDOUSDT",
-  "mc": 747733699,
+  "mc": 749643366,
   "rank": 73,
-  "cg_price": 0.15356,
-  "cg_24h": -2.72548,
-  "cg_7d": -29.766
+  "cg_price": 0.153952,
+  "cg_24h": -3.22159,
+  "cg_7d": -31.1325
  },
  {
   "id": "societe-generale-forge-eurcv",
   "symbol": "eurcv",
   "name": "EUR CoinVertible",
   "tv": "BINANCE:EURCVUSDT",
-  "mc": 714772068,
+  "mc": 714788996,
   "rank": 76,
   "cg_price": 1.07,
-  "cg_24h": 0.1564,
-  "cg_7d": 0.3219
+  "cg_24h": 0.09016,
+  "cg_7d": 0.3071
  },
  {
   "id": "kaspa",
   "symbol": "kas",
   "name": "Kaspa",
   "tv": "MEXC:KASUSDT",
-  "mc": 677362497,
+  "mc": 677288634,
   "rank": 78,
-  "cg_price": 0.02430468,
-  "cg_24h": -0.1032,
-  "cg_7d": 9.723
- },
- {
-  "id": "pi-network",
-  "symbol": "pi",
-  "name": "Pi Network",
-  "tv": "GATEIO:PIUSDT",
-  "mc": 657905513,
-  "rank": 80,
-  "cg_price": 0.056995,
-  "cg_24h": 2.33818,
-  "cg_7d": 10.6431
- },
- {
-  "id": "mantle",
-  "symbol": "mnt",
-  "name": "Mantle",
-  "tv": "KUCOIN:MNTUSDT",
-  "mc": 647402685,
-  "rank": 82,
-  "cg_price": 0.195472,
-  "cg_24h": -0.09021,
-  "cg_7d": -2.9808
+  "cg_price": 0.02430203,
+  "cg_24h": -0.30644,
+  "cg_7d": 8.5553
  },
  {
   "id": "lighter",
   "symbol": "lit",
   "name": "Lighter",
   "tv": "GATEIO:LITUSDT",
-  "mc": 642217446,
+  "mc": 662152748,
+  "rank": 80,
+  "cg_price": 2.65,
+  "cg_24h": 0.71447,
+  "cg_7d": 2.3805
+ },
+ {
+  "id": "pi-network",
+  "symbol": "pi",
+  "name": "Pi Network",
+  "tv": "GATEIO:PIUSDT",
+  "mc": 658252565,
+  "rank": 81,
+  "cg_price": 0.057025,
+  "cg_24h": 0.91726,
+  "cg_7d": 9.8223
+ },
+ {
+  "id": "mantle",
+  "symbol": "mnt",
+  "name": "Mantle",
+  "tv": "KUCOIN:MNTUSDT",
+  "mc": 644943855,
   "rank": 83,
-  "cg_price": 2.57,
-  "cg_24h": -2.8859,
-  "cg_7d": -0.3408
+  "cg_price": 0.194729,
+  "cg_24h": -1.68724,
+  "cg_7d": -5.0957
  },
  {
   "id": "midnight-3",
   "symbol": "night",
   "name": "Midnight",
   "tv": "BINANCE:NIGHTUSDT",
-  "mc": 631751471,
+  "mc": 632134122,
   "rank": 84,
-  "cg_price": 0.03804036,
-  "cg_24h": 0.66189,
-  "cg_7d": -0.9273
+  "cg_price": 0.0380634,
+  "cg_24h": 0.0151,
+  "cg_7d": -1.1195
  },
  {
   "id": "polygon-ecosystem-token",
   "symbol": "pol",
   "name": "POL (ex-MATIC)",
   "tv": "BINANCE:POLUSDT",
-  "mc": 596215572,
+  "mc": 594193646,
   "rank": 86,
-  "cg_price": 0.056309,
-  "cg_24h": -0.49313,
-  "cg_7d": -6.6422
- },
- {
-  "id": "bitway",
-  "symbol": "btw",
-  "name": "Bitway",
-  "tv": "BINANCE:BTWUSDT",
-  "mc": 574249358,
-  "rank": 87,
-  "cg_price": 0.799089,
-  "cg_24h": -14.07506,
-  "cg_7d": -75.8539
+  "cg_price": 0.056115,
+  "cg_24h": -1.50456,
+  "cg_7d": -7.187
  },
  {
   "id": "render-token",
   "symbol": "render",
   "name": "Render",
   "tv": "MEXC:RENDERUSDT",
-  "mc": 569336786,
-  "rank": 88,
-  "cg_price": 1.023,
-  "cg_24h": -1.82035,
-  "cg_7d": -4.8046
+  "mc": 561937772,
+  "rank": 87,
+  "cg_price": 1.01,
+  "cg_24h": -3.73152,
+  "cg_7d": -7.7049
  },
  {
   "id": "xdce-crowd-sale",
   "symbol": "xdc",
   "name": "XDC Network",
   "tv": "GATEIO:XDCUSDT",
-  "mc": 550881494,
-  "rank": 89,
-  "cg_price": 0.02440763,
-  "cg_24h": -2.15992,
-  "cg_7d": -1.4065
+  "mc": 552492829,
+  "rank": 88,
+  "cg_price": 0.02447899,
+  "cg_24h": -1.20944,
+  "cg_7d": -2.1454
  },
  {
   "id": "beldex",
   "symbol": "bdx",
   "name": "Beldex",
   "tv": "BINANCE:BDXUSDT",
-  "mc": 533148817,
-  "rank": 92,
-  "cg_price": 0.067721,
-  "cg_24h": -0.97248,
-  "cg_7d": 0.6108
+  "mc": 534362853,
+  "rank": 90,
+  "cg_price": 0.067875,
+  "cg_24h": -4.04199,
+  "cg_7d": -0.0186
  },
  {
   "id": "pancakeswap-token",
   "symbol": "cake",
   "name": "PancakeSwap",
   "tv": "BINANCE:CAKEUSDT",
-  "mc": 530185850,
-  "rank": 93,
+  "mc": 528571833,
+  "rank": 92,
   "cg_price": 1.52,
-  "cg_24h": 1.7712,
-  "cg_7d": 5.8092
+  "cg_24h": 0.90218,
+  "cg_7d": 5.0299
+ },
+ {
+  "id": "bitway",
+  "symbol": "btw",
+  "name": "Bitway",
+  "tv": "BINANCE:BTWUSDT",
+  "mc": 518705397,
+  "rank": 94,
+  "cg_price": 0.721798,
+  "cg_24h": -20.24108,
+  "cg_7d": -77.8993
  },
  {
   "id": "cosmos",
   "symbol": "atom",
   "name": "Cosmos Hub",
   "tv": "BINANCE:ATOMUSDT",
-  "mc": 516892781,
+  "mc": 516053572,
   "rank": 95,
-  "cg_price": 0.94121,
-  "cg_24h": -1.42737,
-  "cg_7d": -3.8683
+  "cg_price": 0.939637,
+  "cg_24h": -2.45522,
+  "cg_7d": -5.0027
  },
  {
   "id": "injective-protocol",
   "symbol": "inj",
   "name": "Injective",
   "tv": "BINANCE:INJUSDT",
-  "mc": 516590964,
+  "mc": 515270621,
   "rank": 96,
-  "cg_price": 5.17,
-  "cg_24h": -0.38205,
-  "cg_7d": 2.0299
+  "cg_price": 5.15,
+  "cg_24h": -2.45731,
+  "cg_7d": 0.4345
  },
  {
   "id": "nexo",
   "symbol": "nexo",
   "name": "NEXO",
   "tv": "MEXC:NEXOUSDT",
-  "mc": 514685785,
+  "mc": 513390955,
   "rank": 97,
-  "cg_price": 0.514686,
-  "cg_24h": -2.00298,
-  "cg_7d": -0.035
+  "cg_price": 0.513391,
+  "cg_24h": -1.71447,
+  "cg_7d": -0.3364
  },
  {
   "id": "starknet",
   "symbol": "strk",
   "name": "Starknet",
   "tv": "GATEIO:STRKUSDT",
-  "mc": 491446836,
+  "mc": 493310953,
   "rank": 99,
-  "cg_price": 0.060855,
-  "cg_24h": -1.50816,
-  "cg_7d": 35.0804
+  "cg_price": 0.061086,
+  "cg_24h": -2.9768,
+  "cg_7d": 38.7458
  },
  {
   "id": "layerzero",
   "symbol": "zro",
   "name": "LayerZero",
   "tv": "GATEIO:ZROUSDT",
-  "mc": 408899297,
+  "mc": 404024649,
   "rank": 101,
-  "cg_price": 0.623877,
-  "cg_24h": -0.72109,
-  "cg_7d": -12.7703
+  "cg_price": 0.61644,
+  "cg_24h": -2.79616,
+  "cg_7d": -14.6823
  },
  {
   "id": "dash",
   "symbol": "dash",
   "name": "Dash",
   "tv": "BINANCE:DASHUSDT",
-  "mc": 386609959,
+  "mc": 384712963,
   "rank": 103,
-  "cg_price": 30.03,
-  "cg_24h": -0.2118,
-  "cg_7d": 3.566
+  "cg_price": 29.88,
+  "cg_24h": -1.21422,
+  "cg_7d": 1.4629
  },
  {
   "id": "bittorrent",
   "symbol": "btt",
   "name": "BitTorrent",
   "tv": "GATEIO:BTTUSDT",
-  "mc": 382547603,
+  "mc": 382121655,
   "rank": 104,
-  "cg_price": 3.95043e-07,
-  "cg_24h": 0.472,
-  "cg_7d": 4.0937
+  "cg_price": 3.94603e-07,
+  "cg_24h": -0.00628,
+  "cg_7d": 4.2115
  },
  {
   "id": "filecoin",
   "symbol": "fil",
   "name": "Filecoin",
   "tv": "BINANCE:FILUSDT",
-  "mc": 379248761,
+  "mc": 377827159,
   "rank": 106,
-  "cg_price": 0.439399,
-  "cg_24h": -0.91295,
-  "cg_7d": -5.2047
+  "cg_price": 0.437745,
+  "cg_24h": -1.73846,
+  "cg_7d": -4.4147
  },
  {
   "id": "vechain",
   "symbol": "vet",
   "name": "VeChain",
   "tv": "GATEIO:VETUSDT",
-  "mc": 375313386,
+  "mc": 368908793,
   "rank": 107,
-  "cg_price": 0.00436487,
-  "cg_24h": -3.4594,
-  "cg_7d": -3.1862
+  "cg_price": 0.00429038,
+  "cg_24h": -5.26414,
+  "cg_7d": -4.1372
  },
  {
   "id": "raydium",
   "symbol": "ray",
   "name": "Raydium",
   "tv": "MEXC:RAYUSDT",
-  "mc": 360041544,
+  "mc": 358589081,
   "rank": 108,
   "cg_price": 1.33,
-  "cg_24h": -1.51332,
-  "cg_7d": 4.0296
+  "cg_24h": -3.67474,
+  "cg_7d": 3.4297
  },
  {
   "id": "flare-networks",
   "symbol": "flr",
   "name": "Flare",
   "tv": "GATEIO:FLRUSDT",
-  "mc": 354044474,
+  "mc": 353155312,
   "rank": 110,
-  "cg_price": 0.0040143,
-  "cg_24h": 0.21197,
-  "cg_7d": -3.7726
- },
- {
-  "id": "ether-fi",
-  "symbol": "ethfi",
-  "name": "Ether.fi",
-  "tv": "GATEIO:ETHFIUSDT",
-  "mc": 347245077,
-  "rank": 111,
-  "cg_price": 0.347754,
-  "cg_24h": -2.12495,
-  "cg_7d": -8.5338
- },
- {
-  "id": "blockstack",
-  "symbol": "stx",
-  "name": "Stacks",
-  "tv": "BINANCE:STXUSDT",
-  "mc": 345615430,
-  "rank": 112,
-  "cg_price": 0.182578,
-  "cg_24h": -1.83152,
-  "cg_7d": -8.2786
+  "cg_price": 0.00400422,
+  "cg_24h": -0.58977,
+  "cg_7d": -4.9145
  },
  {
   "id": "derive",
   "symbol": "drv",
   "name": "Derive",
   "tv": "GATEIO:DRVUSDT",
-  "mc": 343956960,
+  "mc": 346379648,
+  "rank": 111,
+  "cg_price": 0.325767,
+  "cg_24h": -0.33179,
+  "cg_7d": -6.7407
+ },
+ {
+  "id": "ether-fi",
+  "symbol": "ethfi",
+  "name": "Ether.fi",
+  "tv": "GATEIO:ETHFIUSDT",
+  "mc": 343190204,
   "rank": 113,
-  "cg_price": 0.323488,
-  "cg_24h": -0.29839,
-  "cg_7d": -6.7916
+  "cg_price": 0.343693,
+  "cg_24h": -3.63821,
+  "cg_7d": -11.2908
+ },
+ {
+  "id": "blockstack",
+  "symbol": "stx",
+  "name": "Stacks",
+  "tv": "BINANCE:STXUSDT",
+  "mc": 343110766,
+  "rank": 112,
+  "cg_price": 0.181248,
+  "cg_24h": -3.29772,
+  "cg_7d": -10.2403
  },
  {
   "id": "aero",
   "symbol": "aero",
   "name": "Aero",
   "tv": "BINANCE:AEROUSDT",
-  "mc": 327233716,
+  "mc": 324773372,
   "rank": 114,
-  "cg_price": 0.411541,
-  "cg_24h": -0.01918,
-  "cg_7d": 2.6343
+  "cg_price": 0.408441,
+  "cg_24h": -2.081,
+  "cg_7d": -1.0126
  },
  {
   "id": "pyth-network",
   "symbol": "pyth",
   "name": "Pyth Network",
   "tv": "BINANCE:PYTHUSDT",
-  "mc": 318808669,
+  "mc": 315578038,
   "rank": 115,
-  "cg_price": 0.04048386,
-  "cg_24h": -1.40073,
-  "cg_7d": -9.0211
+  "cg_price": 0.04007362,
+  "cg_24h": -3.23781,
+  "cg_7d": -11.483
  },
  {
   "id": "aptos",
   "symbol": "apt",
   "name": "Aptos",
   "tv": "BINANCE:APTUSDT",
-  "mc": 309525095,
+  "mc": 307439731,
   "rank": 117,
-  "cg_price": 0.345638,
-  "cg_24h": -1.41662,
-  "cg_7d": -7.3474
+  "cg_price": 0.343306,
+  "cg_24h": -2.62595,
+  "cg_7d": -7.776
  },
  {
   "id": "adi-token",
   "symbol": "adi",
   "name": "ADI",
   "tv": "BINANCE:ADIUSDT",
-  "mc": 301731145,
+  "mc": 302604155,
   "rank": 119,
-  "cg_price": 6.91,
-  "cg_24h": -0.27285,
-  "cg_7d": -0.2918
+  "cg_price": 6.93,
+  "cg_24h": -0.2396,
+  "cg_7d": -0.5293
  },
  {
   "id": "bitcoin-cash-sv",
   "symbol": "bsv",
   "name": "Bitcoin SV",
   "tv": "GATEIO:BSVUSDT",
-  "mc": 282546918,
+  "mc": 281632474,
   "rank": 121,
-  "cg_price": 14.04,
-  "cg_24h": -1.88651,
-  "cg_7d": 1.3033
+  "cg_price": 13.99,
+  "cg_24h": -1.96792,
+  "cg_7d": 0.3967
  },
  {
   "id": "official-trump",
   "symbol": "trump",
   "name": "Official Trump",
   "tv": "BINANCE:TRUMPUSDT",
-  "mc": 276001971,
+  "mc": 275861643,
   "rank": 123,
-  "cg_price": 0.748866,
-  "cg_24h": -1.68509,
-  "cg_7d": -4.3913
+  "cg_price": 0.748485,
+  "cg_24h": -3.00504,
+  "cg_7d": -3.2159
  },
  {
   "id": "btse-token",
   "symbol": "btse",
   "name": "BTSE Token",
   "tv": "BINANCE:BTSEUSDT",
-  "mc": 258868090,
+  "mc": 259879155,
   "rank": 125,
   "cg_price": 1.6,
-  "cg_24h": 2.12453,
-  "cg_7d": 11.4802
+  "cg_24h": 2.38803,
+  "cg_7d": 11.6914
  },
  {
   "id": "onyc",
   "symbol": "onyc",
   "name": "OnRe Tokenized Reinsurance",
   "tv": "BINANCE:ONYCUSDT",
-  "mc": 254857209,
+  "mc": 254859388,
   "rank": 126,
   "cg_price": 1.18,
-  "cg_24h": 0.01343,
-  "cg_7d": 0.2435
+  "cg_24h": -0.02018,
+  "cg_7d": 0.2487
  },
  {
   "id": "midas-fasanara-global-open",
@@ -858,180 +858,180 @@
   "cg_7d": 0.5481
  },
  {
+  "id": "monad",
+  "symbol": "mon",
+  "name": "Monad",
+  "tv": "BINANCE:MONUSDT",
+  "mc": 244997009,
+  "rank": 130,
+  "cg_price": 0.00905015,
+  "cg_24h": 0.15916,
+  "cg_7d": 2.8833
+ },
+ {
   "id": "spx6900",
   "symbol": "spx",
   "name": "SPX6900",
   "tv": "MEXC:SPXUSDT",
-  "mc": 244055194,
-  "rank": 130,
-  "cg_price": 0.262147,
-  "cg_24h": -2.15652,
-  "cg_7d": 3.7816
+  "mc": 244577821,
+  "rank": 131,
+  "cg_price": 0.262708,
+  "cg_24h": -3.08731,
+  "cg_7d": 1.9099
  },
  {
   "id": "celestia",
   "symbol": "tia",
   "name": "Celestia",
   "tv": "GATEIO:TIAUSDT",
-  "mc": 243233430,
-  "rank": 131,
-  "cg_price": 0.242731,
-  "cg_24h": -1.33673,
-  "cg_7d": -3.8349
- },
- {
-  "id": "monad",
-  "symbol": "mon",
-  "name": "Monad",
-  "tv": "BINANCE:MONUSDT",
-  "mc": 240373127,
+  "mc": 241673202,
   "rank": 132,
-  "cg_price": 0.00888,
-  "cg_24h": 1.54523,
-  "cg_7d": 2.4853
+  "cg_price": 0.241113,
+  "cg_24h": -4.06058,
+  "cg_7d": -6.0528
  },
  {
   "id": "grass",
   "symbol": "grass",
   "name": "Grass",
   "tv": "GATEIO:GRASSUSDT",
-  "mc": 226757780,
+  "mc": 226232902,
   "rank": 134,
-  "cg_price": 0.308967,
-  "cg_24h": -1.32319,
-  "cg_7d": -1.0857
+  "cg_price": 0.308252,
+  "cg_24h": -2.08525,
+  "cg_7d": -4.0792
  },
  {
   "id": "curve-dao-token",
   "symbol": "crv",
   "name": "Curve DAO",
   "tv": "GATEIO:CRVUSDT",
-  "mc": 222557324,
+  "mc": 220651215,
   "rank": 136,
-  "cg_price": 0.13925,
-  "cg_24h": 2.73172,
-  "cg_7d": 2.9455
+  "cg_price": 0.138036,
+  "cg_24h": -0.2662,
+  "cg_7d": 1.2169
  },
  {
   "id": "frax",
   "symbol": "frax",
   "name": "Legacy Frax Dollar",
   "tv": ":FRAXUSDT",
-  "mc": 217337364,
+  "mc": 217350446,
   "rank": 137,
-  "cg_price": 0.992189,
-  "cg_24h": 0.54802,
-  "cg_7d": -0.0469
+  "cg_price": 0.992249,
+  "cg_24h": 0.54252,
+  "cg_7d": -0.0808
  },
  {
   "id": "usa",
   "symbol": "usat",
   "name": "USAT",
   "tv": "BINANCE:USATUSDT",
-  "mc": 214452188,
+  "mc": 214498435,
   "rank": 138,
-  "cg_price": 0.998532,
-  "cg_24h": -0.01489,
-  "cg_7d": -0.0504
+  "cg_price": 0.998747,
+  "cg_24h": 0.00165,
+  "cg_7d": -0.0389
  },
  {
   "id": "virtual-protocol",
   "symbol": "virtual",
   "name": "Virtuals Protocol",
   "tv": "MEXC:VIRTUALUSDT",
-  "mc": 212656652,
+  "mc": 212410746,
   "rank": 139,
-  "cg_price": 0.322997,
-  "cg_24h": -0.1516,
-  "cg_7d": 0.774
+  "cg_price": 0.322624,
+  "cg_24h": -1.34412,
+  "cg_7d": 0.0001
  },
  {
   "id": "tezos",
   "symbol": "xtz",
   "name": "Tezos",
   "tv": "GATEIO:XTZUSDT",
-  "mc": 208710134,
+  "mc": 208445198,
   "rank": 140,
-  "cg_price": 0.188887,
-  "cg_24h": -2.68258,
-  "cg_7d": -0.1627
+  "cg_price": 0.188646,
+  "cg_24h": -2.73917,
+  "cg_7d": -0.6219
  },
  {
   "id": "ozone-chain",
   "symbol": "ozo",
   "name": "Ozone Chain",
   "tv": "BINANCE:OZOUSDT",
-  "mc": 200796425,
+  "mc": 200808290,
   "rank": 143,
-  "cg_price": 0.20896,
-  "cg_24h": -0.18133,
-  "cg_7d": 0.3809
+  "cg_price": 0.208972,
+  "cg_24h": -0.07805,
+  "cg_7d": 0.4128
  },
  {
   "id": "sentient",
   "symbol": "sent",
   "name": "Sentient",
   "tv": "BINANCE:SENTUSDT",
-  "mc": 199623869,
+  "mc": 198403779,
   "rank": 144,
-  "cg_price": 0.02758043,
-  "cg_24h": -0.6915,
-  "cg_7d": 0.1188
+  "cg_price": 0.02741186,
+  "cg_24h": -1.27142,
+  "cg_7d": 0.3014
  },
  {
   "id": "terra-luna",
   "symbol": "lunc",
   "name": "Terra Luna Classic",
   "tv": "GATEIO:LUNCUSDT",
-  "mc": 197601665,
+  "mc": 197893125,
   "rank": 145,
-  "cg_price": 3.581e-05,
-  "cg_24h": -1.55989,
-  "cg_7d": -5.6111
+  "cg_price": 3.586e-05,
+  "cg_24h": -1.66304,
+  "cg_7d": -4.861
  },
  {
   "id": "beam-2",
   "symbol": "beam",
   "name": "Beam",
   "tv": "BINANCE:BEAMUSDT",
-  "mc": 193616780,
+  "mc": 192499673,
   "rank": 146,
-  "cg_price": 0.00336807,
-  "cg_24h": 1.71005,
-  "cg_7d": -5.1235
+  "cg_price": 0.00334864,
+  "cg_24h": 1.33174,
+  "cg_7d": -5.966
  },
  {
   "id": "kite-2",
   "symbol": "kite",
   "name": "Kite",
   "tv": "GATEIO:KITEUSDT",
-  "mc": 189098167,
+  "mc": 190339457,
   "rank": 148,
-  "cg_price": 0.063327,
-  "cg_24h": -0.63237,
-  "cg_7d": -4.5614
+  "cg_price": 0.063743,
+  "cg_24h": -0.53922,
+  "cg_7d": -1.7612
  },
  {
   "id": "fetch-ai",
   "symbol": "fet",
   "name": "Artificial Superintelligence Alliance",
   "tv": "BINANCE:FETUSDT",
-  "mc": 184657142,
+  "mc": 182541949,
   "rank": 150,
-  "cg_price": 0.079886,
-  "cg_24h": -1.39331,
-  "cg_7d": -9.9597
+  "cg_price": 0.078971,
+  "cg_24h": -2.96475,
+  "cg_7d": -12.9962
  },
  {
   "id": "lido-dao",
   "symbol": "ldo",
   "name": "Lido DAO",
   "tv": "BINANCE:LDOUSDT",
-  "mc": 178246530,
+  "mc": 178305301,
   "rank": 152,
-  "cg_price": 0.216601,
-  "cg_24h": -0.36276,
-  "cg_7d": -2.724
+  "cg_price": 0.216673,
+  "cg_24h": -1.08136,
+  "cg_7d": -3.8817
  },
  {
   "id": "spiko-us-t-bills-money-market-fund",
@@ -1049,29 +1049,29 @@
   "symbol": "wlfi",
   "name": "World Liberty Financial",
   "tv": "BINANCE:WLFIUSDT",
-  "mc": 175171225,
+  "mc": 174820052,
   "rank": 154,
-  "cg_price": 0.00656955,
-  "cg_24h": -1.24891,
-  "cg_7d": -7.1207
+  "cg_price": 0.00655638,
+  "cg_24h": -2.78873,
+  "cg_7d": -6.6966
  },
  {
   "id": "kaia",
   "symbol": "kaia",
   "name": "Kaia",
   "tv": "GATEIO:KAIAUSDT",
-  "mc": 173565309,
+  "mc": 172507879,
   "rank": 155,
-  "cg_price": 0.02673111,
-  "cg_24h": -0.55351,
-  "cg_7d": -1.8387
+  "cg_price": 0.02656825,
+  "cg_24h": -1.52659,
+  "cg_7d": -3.0909
  },
  {
   "id": "nest-blackopal-liquidstone-ii-vault",
   "symbol": "nopal",
   "name": "Nest BlackOpal LiquidStone II Vault",
   "tv": "BINANCE:NOPALUSDT",
-  "mc": 171892608,
+  "mc": 171896476,
   "rank": 156,
   "cg_price": 1.13,
   "cg_24h": 0.02588,
@@ -1082,21 +1082,21 @@
   "symbol": "bonk",
   "name": "Bonk",
   "tv": "GATEIO:BONKUSDT",
-  "mc": 171402746,
+  "mc": 170330983,
   "rank": 157,
-  "cg_price": 1.95e-06,
-  "cg_24h": -1.43714,
-  "cg_7d": -3.8382
+  "cg_price": 1.94e-06,
+  "cg_24h": -3.23653,
+  "cg_7d": -5.4701
  },
  {
   "id": "pendle",
   "symbol": "pendle",
   "name": "Pendle",
   "tv": "GATEIO:PENDLEUSDT",
-  "mc": 166969050,
+  "mc": 166732498,
   "rank": 159,
-  "cg_price": 0.957911,
-  "cg_24h": 0.09368,
-  "cg_7d": 1.2352
+  "cg_price": 0.956553,
+  "cg_24h": -1.54928,
+  "cg_7d": -0.9203
  }
 ]
